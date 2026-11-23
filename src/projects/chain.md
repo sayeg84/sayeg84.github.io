@@ -7,7 +7,7 @@ scripts:
   - /assets/js/sims/chain.js
 ---
 
-For my master thesis, I worked on a computational geometry problem, about applying optimization methods for untying knotted chains (i.e. segments of lines).
+For my [master thesis](https://tesiunamdocumentos.dgb.unam.mx/ptd2022/junio/0826069/Index.html), I worked on a computational geometry problem, about applying optimization methods for untying knotted chains (i.e. segments of lines).
 
 <div class="plot chain-plot" data-src="/assets/simulations/data/finalPolyEight.json"><p class="plot-status">Loading animation…</p></div>
 
@@ -15,4 +15,4 @@ While continuous optimization methods could be applied without problem to large,
 
 <div class="plot chain-plot" data-src="/assets/simulations/data/needleTraj.json"><p class="plot-status">Loading animation…</p></div>
 
-You can check the source code for the project [here](https://github.com/sayeg84/chainUnlocking). My thesis can be consulted [here](https://tesiunam.dgb.unam.mx/cgi-bin/koha/opac-detail.pl?biblionumber=826069).
+You can check the source code for the project [here](https://github.com/sayeg84/chainUnlocking).  

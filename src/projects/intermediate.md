@@ -8,7 +8,7 @@ scripts:
   - /assets/js/sims/lattice-gas.js
 ---
 
-For my bachelors thesis, I created a Lattice Gas model (equivalent to an Ising model) over 2D networks. The model had the following hamiltonian
+For my [bachelors thesis](https://tesiunam.dgb.unam.mx/cgi-bin/koha/opac-detail.pl?biblionumber=787901), I created a Lattice Gas model (equivalent to an Ising model) over 2D networks. The model had the following hamiltonian
 
 $$
 H(\sigma) = -\mu \sum_{i} \sigma_i - J \sum_{\langle i,j \rangle} \sigma_i \sigma_j  + C \sum_{\langle i,j \rangle \in L} \sigma_i \sigma_j
